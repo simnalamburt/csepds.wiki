@@ -5,11 +5,16 @@
    * 매주 수요일 1730시, 병서가 부장 대신 대타로 출석
 1. 컴퓨터 전시회
    * 메일 보냈음. 엄교수님의 대답을 기다리는중.
-1. 과방 도서정리
+1. 과방 도서 관리
+   * 책을 정리함
+1. 판도라의 상자 관리
+   * 만드는중
 1. [스누치트](http://snucheat.com/)
+   * 버전2 작업중
 1. [스누씨](https://www.snucse.org/) 소모임 관리
-   * [전공마당](https://www.snucse.org/toor)
-   * [전공학술부](https://www.snucse.org/toor)
+   1. [전공마당](https://www.snucse.org/toor)
+      * 새 대문을 만들었음
+   1. [전공학술부](https://www.snucse.org/toor)
 1. 전공학술회 `?`
 
 ### 정책
