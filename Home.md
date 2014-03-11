@@ -10,6 +10,7 @@
 1. 판도라의 상자 관리
    * 만드는중
 1. [스누치트](http://snucheat.com/)
+   * 대형사고 발생해서 수습했었음.
    * 버전2 작업중
 1. [스누씨](https://www.snucse.org/) 소모임 관리
    1. [전공마당](https://www.snucse.org/toor)
