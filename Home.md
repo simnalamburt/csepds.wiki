@@ -12,7 +12,7 @@
    * 병서가 새내기들 수업 족보 모으는중
 1. [스누씨](https://www.snucse.org/) 소모임 관리
    1. [전공마당](https://www.snucse.org/toor)
-      * 대문 업데이트 필요함
+      * 대문 버튼 책처럼 만들기
    1. [전공학술부](https://www.snucse.org/toor)
 
 ### 정책
